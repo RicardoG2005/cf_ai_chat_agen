@@ -1,0 +1,4 @@
+# Optional: only needed if you add an external LLM (e.g. OpenAI) later.
+# OPENAI_API_KEY=your_key
+
+# Workers AI uses the AI binding in wrangler.jsonc; no .dev.vars required for Llama 3.3.
